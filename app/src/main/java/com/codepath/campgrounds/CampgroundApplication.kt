@@ -1,4 +1,8 @@
 package com.codepath.campgrounds
 
-class CampgroundApplication {
+import android.app.Application
+
+class CampgroundApplication : Application() {
+    val db by lazy { AppDatabase.getInstance(this) }
 }
+
